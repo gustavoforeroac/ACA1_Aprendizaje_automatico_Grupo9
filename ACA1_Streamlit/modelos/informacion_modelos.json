@@ -1,0 +1,23 @@
+{
+    "modelos": [
+        "Regresión Lineal",
+        "Árbol de Decisión",
+        "Random Forest",
+        "Red Neuronal MLP"
+    ],
+    "variables_predictoras": [
+        "Country",
+        "TotalQuantity",
+        "NumberOfLines",
+        "UniqueProducts",
+        "MeanUnitPrice",
+        "MaxUnitPrice",
+        "Year",
+        "Month",
+        "DayOfWeek",
+        "Hour",
+        "IsWeekend"
+    ],
+    "version_sklearn": "1.6.1",
+    "version_pandas": "2.2.3"
+}
